@@ -1,0 +1,325 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2024-01-01T00:00:00Z",
+  "tomicas": [
+    {
+      "id": 1,
+      "number": 1,
+      "name": "日産 GT-R",
+      "nameKana": "にっさん じーてぃーあーる",
+      "releaseDate": "2020-01-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000001",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": true
+      }
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "name": "スバル BRZ",
+      "nameKana": "すばる びーあーるぜっと",
+
+      "releaseDate": "2020-01-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000002",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": true
+      }
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "name": "マツダ CX-5 パトロールカー",
+      "nameKana": "まつだ しーえっくすふぁいぶ ぱとろーるかー",
+
+      "releaseDate": "2020-01-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000003",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": true
+      }
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "name": "ホンダ シビック TYPE R",
+      "nameKana": "ほんだ しびっく たいぷあーる",
+
+      "releaseDate": "2020-02-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000004",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": true
+      }
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "name": "トヨタ クラウン パトカー",
+      "nameKana": "とよた くらうん ぱとかー",
+
+      "releaseDate": "2020-02-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000005",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": true
+      }
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "name": "ランボルギーニ アヴェンタドール",
+      "nameKana": "らんぼるぎーに あゔぇんたどーる",
+
+      "releaseDate": "2020-03-01",
+      "isCurrent": true,
+      "retailPrice": 550,
+      "janCode": "4904810000006",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": false
+      }
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "name": "フェラーリ 488 GTB",
+      "nameKana": "ふぇらーり よんはちはち じーてぃーびー",
+
+      "releaseDate": "2020-03-01",
+      "isCurrent": true,
+      "retailPrice": 550,
+      "janCode": "4904810000007",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": false
+      }
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "name": "日野 はしご消防車",
+      "nameKana": "ひの はしごしょうぼうしゃ",
+
+      "releaseDate": "2020-04-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000008",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": false
+      }
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "name": "コマツ ブルドーザー",
+      "nameKana": "こまつ ぶるどーざー",
+
+      "releaseDate": "2020-04-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000009",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": false
+      }
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "name": "トヨタ アルファード",
+      "nameKana": "とよた あるふぁーど",
+
+      "releaseDate": "2020-05-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000010",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": true
+      }
+    },
+    {
+      "id": 11,
+      "number": 33,
+      "name": "三菱ふそう スーパーグレート",
+      "nameKana": "みつびしふそう すーぱーぐれーと",
+
+      "releaseDate": "2020-05-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000011",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": false
+      }
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "name": "メルセデスベンツ Gクラス",
+      "nameKana": "めるせですべんつ じーくらす",
+
+      "releaseDate": "2020-06-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000012",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": true
+      }
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "name": "マクラーレン 720S",
+      "nameKana": "まくらーれん ななにまるえす",
+
+      "releaseDate": "2020-06-01",
+      "isCurrent": true,
+      "retailPrice": 660,
+      "janCode": "4904810000013",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": false
+      }
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "name": "スズキ ジムニー",
+      "nameKana": "すずき じむにー",
+
+      "releaseDate": "2020-07-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000014",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": true
+      }
+    },
+    {
+      "id": 15,
+      "number": 15,
+      "name": "トヨタ ハイエース 救急車",
+      "nameKana": "とよた はいえーす きゅうきゅうしゃ",
+
+      "releaseDate": "2020-07-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000015",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": false
+      }
+    },
+    {
+      "id": 16,
+      "number": 16,
+      "name": "日産 フェアレディZ",
+      "nameKana": "にっさん ふぇあれでぃぜっと",
+
+      "releaseDate": "2020-08-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000016",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": true
+      }
+    },
+    {
+      "id": 17,
+      "number": 17,
+      "name": "ヤマハ YZF-R1",
+      "nameKana": "やまは わいぜっとえふあーるわん",
+
+      "releaseDate": "2020-08-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000017",
+      "details": {
+        "scale": "1/32",
+        "doors": false,
+        "suspension": false
+      }
+    },
+    {
+      "id": 18,
+      "number": 18,
+      "name": "日立建機 ショベルカー",
+      "nameKana": "ひたちけんき しょべるかー",
+
+      "releaseDate": "2020-09-01",
+      "isCurrent": true,
+      "retailPrice": 495,
+      "janCode": "4904810000018",
+      "details": {
+        "scale": "1/64",
+        "doors": false,
+        "suspension": false
+      }
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "name": "BMW i8",
+      "nameKana": "びーえむだぶりゅー あいえいと",
+
+      "releaseDate": "2020-09-01",
+      "isCurrent": true,
+      "retailPrice": 550,
+      "janCode": "4904810000019",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": false
+      }
+    },
+    {
+      "id": 20,
+      "number": 20,
+      "name": "ポルシェ 911",
+      "nameKana": "ぽるしぇ きゅういちいち",
+
+      "releaseDate": "2020-10-01",
+      "isCurrent": true,
+      "retailPrice": 550,
+      "janCode": "4904810000020",
+      "details": {
+        "scale": "1/64",
+        "doors": true,
+        "suspension": false
+      }
+    }
+  ]
+}
