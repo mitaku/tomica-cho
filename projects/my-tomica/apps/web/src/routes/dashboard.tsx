@@ -1,22 +1,8 @@
 import { useQuery } from "@tanstack/react-query";
-import {
-  Grid3x3,
-  Package,
-  Settings,
-  Share2,
-  Star,
-  TrendingUp,
-} from "lucide-react";
+import { Package, Share2, Star, TrendingUp } from "lucide-react";
 import { useEffect } from "react";
-import { Link, useNavigate } from "react-router";
-import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+import { useNavigate } from "react-router";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { authClient } from "@/lib/auth-client";
 import { trpc } from "@/utils/trpc";
 
@@ -143,36 +129,6 @@ export default function Dashboard() {
                 {collectionQuery.data.publicUrl}
               </p>
             )}
-          </CardContent>
-        </Card>
-      </div>
-
-      {/* クイックアクション */}
-      <div className="mb-6">
-        <Card>
-          <CardHeader>
-            <CardTitle>クイックアクション</CardTitle>
-            <CardDescription>よく使う機能へのショートカット</CardDescription>
-          </CardHeader>
-          <CardContent className="grid gap-2">
-            <Button asChild className="justify-start">
-              <Link to="/collection">
-                <Grid3x3 className="mr-2 h-4 w-4" />
-                コレクション管理
-              </Link>
-            </Button>
-            <Button asChild className="justify-start" variant="outline">
-              <Link to="/settings">
-                <Share2 className="mr-2 h-4 w-4" />
-                設定
-              </Link>
-            </Button>
-            <Button asChild className="justify-start" variant="outline">
-              <Link to="/settings">
-                <Settings className="mr-2 h-4 w-4" />
-                アカウント設定
-              </Link>
-            </Button>
           </CardContent>
         </Card>
       </div>
