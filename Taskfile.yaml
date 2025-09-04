@@ -1,0 +1,17 @@
+version: "3"
+
+tasks:
+  default:
+    cmd: task --list --sort alphanumeric
+    silent: true
+
+includes:
+  claude:usage:
+    taskfile: taskfiles/claude_usage.yaml
+  docs:
+    taskfile: taskfiles/docs.yaml
+    dir: docs
+  format:
+    taskfile: taskfiles/format.yaml
+  vibe-kanban:
+    taskfile: taskfiles/vibe-kanban.yaml

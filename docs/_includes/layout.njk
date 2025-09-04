@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }}{% if title and title != site.title %} - {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="site-title">{{ site.title }}</a>
+      <div id="search" class="search-container"></div>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <aside class="sidebar">
+      <nav class="site-nav">
+        <ul>
+          <li><a href="/">ホーム</a></li>
+          <li>
+            <a href="/getting-started/">🚀 はじめに</a>
+          </li>
+          <li>
+            <a href="/guides/">📖 ガイド</a>
+          </li>
+          <li>
+            <a href="/development/">💡 開発手法</a>
+            <ul>
+              <li><a href="/development/spec-driven-development/">Spec-Driven Development</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="/ci-cd/">🔧 CI/CD</a>
+          </li>
+          <li>
+            <a href="/reference/">📋 リファレンス</a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <article>
+        {{ content | safe }}
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; {{ current.year }} {{ site.title }}</p>
+    </div>
+  </footer>
+
+  <!-- Pagefind JS is automatically added by the plugin -->
+  
+  <!-- Pagefind日本語カスタマイズ -->
+  {{ pagefind.script | safe }}
+  
+  <!-- Mermaid ダイアグラム -->
+  {{ mermaid.script | safe }}
+</body>
+</html>

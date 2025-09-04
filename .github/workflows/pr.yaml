@@ -1,0 +1,308 @@
+name: PR
+
+on:
+  pull_request:
+    types:
+      - opened
+      - synchronize
+      - reopened
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  # Detect what files changed
+  changes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      aqua: ${{ steps.filter.outputs.aqua }}
+      workflows: ${{ steps.filter.outputs.workflows }}
+      code: ${{ steps.filter.outputs.code }}
+      docs: ${{ steps.filter.outputs.docs }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+
+      - name: Check for file changes
+        uses: dorny/paths-filter@de90cc6fb38fc0963ad72b210f1f284cd68cea36 # v3.0.2
+        id: filter
+        with:
+          filters: |
+            aqua:
+              - '.aqua/**'
+              - 'Taskfile.yaml'
+              - 'taskfiles/**'
+            workflows:
+              - '.github/workflows/**'
+            code:
+              - '**/*.js'
+              - '**/*.ts'
+              - '**/*.jsx'
+              - '**/*.tsx'
+              - '**/*.py'
+              - '**/*.go'
+              - '**/*.rs'
+              - '**/*.java'
+              - '**/*.sh'
+              - '**/Dockerfile'
+              - '**/docker-compose.yml'
+              - '**/compose.yml'
+            docs:
+              - '**/*.md'
+              - 'docs/**'
+
+  # Run when aqua files or code changes
+  lint:
+    needs: changes
+    if: needs.changes.outputs.aqua == 'true' || needs.changes.outputs.code == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+
+      - name: Setup aqua
+        uses: ./.github/actions/setup-aqua
+
+      - name: Show tool versions
+        run: |
+          echo "=== Tool Versions ==="
+          gh --version || true
+          deno --version || true
+          direnv --version || true
+          task --version || true
+          actionlint --version || true
+          pinact --version || true
+
+      - name: Run task checks
+        run: |
+          if [ -f Taskfile.yaml ] || [ -f Taskfile.yml ]; then
+            task --list
+          fi
+
+  # Run when workflow files change
+  actionlint:
+    needs: changes
+    if: needs.changes.outputs.workflows == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+
+      - name: Setup aqua
+        uses: ./.github/actions/setup-aqua
+
+      - name: Lint GitHub Actions workflows
+        run: actionlint -color
+
+  # Run ghalint to check GitHub Actions security policies
+  ghalint:
+    needs: changes
+    if: needs.changes.outputs.workflows == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+
+      - name: Setup aqua
+        uses: ./.github/actions/setup-aqua
+
+      - name: Run ghalint
+        run: |
+          ghalint run
+          # Also check composite actions
+          if [ -d .github/actions ]; then
+            find .github/actions -name "action.yaml" -o -name "action.yml" | while read -r action; do
+              echo "Checking $action"
+              ghalint run-action "$action"
+            done
+          fi
+
+  # Update aqua checksums for Renovate PRs
+  update-aqua-checksums:
+    needs: changes
+    if: |
+      needs.changes.outputs.aqua == 'true' &&
+      (github.actor == 'renovate[bot]' || github.actor == 'renovate-bot')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Generate token
+        id: generate_token
+        uses: suzuki-shunsuke/github-token-action@350d7506222e3a0016491abe85b5c4dd475b67d1 # v0.2.1
+        with:
+          github_app_id: ${{ secrets.GH_APP_ID }}
+          github_app_private_key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          github_app_permissions: >-
+            {
+              "contents": "write",
+              "pull_requests": "write"
+            }
+          github_app_repositories: >-
+            [
+              "${{ github.event.repository.name }}"
+            ]
+
+      - name: Checkout
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          ref: ${{ github.head_ref }}
+          token: ${{ steps.generate_token.outputs.token }}
+          persist-credentials: false
+
+      - name: Setup aqua
+        uses: ./.github/actions/setup-aqua
+
+      - name: Update aqua-checksums.json
+        run: |
+          aqua update-checksum
+          git add .aqua/aqua-checksums.json
+
+      - name: Check if changes exist
+        id: check_changes
+        run: |
+          if git diff --cached --quiet; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Push changes
+        if: steps.check_changes.outputs.has_changes == 'true'
+        env:
+          GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
+        run: |
+          set -euo pipefail
+          
+          # Check if ghcp is available
+          if ! ghcp -v; then
+            echo "::error::ghcp isn't installed. To push a commit, ghcp is required."
+            exit 1
+          fi
+          
+          # Get branch name
+          branch="${GITHUB_HEAD_REF:-}"
+          if [ -z "$branch" ]; then
+            branch="$GITHUB_REF_NAME"
+          fi
+          
+          # Commit changes using ghcp
+          ghcp commit -r "$GITHUB_REPOSITORY" -b "$branch" \
+            -m "chore: update aqua-checksums.json" \
+            .aqua/aqua-checksums.json
+
+  # Enable auto-merge for dependency updates
+  enable-auto-merge:
+    if: |
+      github.actor == 'renovate[bot]' || 
+      github.actor == 'renovate-bot' ||
+      github.actor == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Generate token
+        id: generate_token
+        uses: suzuki-shunsuke/github-token-action@350d7506222e3a0016491abe85b5c4dd475b67d1 # v0.2.1
+        with:
+          github_app_id: ${{ secrets.GH_APP_ID }}
+          github_app_private_key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          github_app_permissions: >-
+            {
+              "contents": "write",
+              "pull_requests": "write"
+            }
+          github_app_repositories: >-
+            [
+              "${{ github.event.repository.name }}"
+            ]
+
+      - name: Enable auto-merge
+        env:
+          GH_TOKEN: ${{ steps.generate_token.outputs.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          # Get PR details
+          PR_DATA=$(gh api repos/${{ github.repository }}/pulls/"${PR_NUMBER}")
+          
+          # Extract update type from PR title/labels
+          PR_TITLE=$(echo "$PR_DATA" | jq -r '.title')
+          PR_LABELS=$(echo "$PR_DATA" | jq -r '.labels[].name' | tr '\n' ' ')
+          
+          # Determine if auto-merge should be enabled
+          ENABLE_AUTOMERGE=false
+          
+          # Check for patch updates - prefer labels, fallback to title
+          if echo "$PR_LABELS" | grep -qE "(patch|fix)"; then
+            ENABLE_AUTOMERGE=true
+          elif echo "$PR_TITLE" | grep -qE "(patch|fix)"; then
+            ENABLE_AUTOMERGE=true
+          fi
+          
+          # Check for dev dependency minor updates - check both labels
+          if echo "$PR_LABELS" | grep -q "devDependencies" && echo "$PR_LABELS" | grep -q "minor"; then
+            ENABLE_AUTOMERGE=true
+          elif echo "$PR_LABELS" | grep -q "devDependencies" && echo "$PR_TITLE" | grep -qE "minor"; then
+            ENABLE_AUTOMERGE=true
+          fi
+          
+          # Enable auto-merge if conditions are met
+          if [ "$ENABLE_AUTOMERGE" = "true" ]; then
+            echo "Enabling auto-merge for PR #${PR_NUMBER}"
+            gh pr merge "${PR_NUMBER}" --auto --squash --delete-branch
+          else
+            echo "Auto-merge not enabled for PR #${PR_NUMBER} (not a patch update or dev dependency minor update)"
+          fi
+
+  # Status check - depends on all other jobs
+  status-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    needs:
+      - changes
+      - lint
+      - actionlint
+      - ghalint
+      - update-aqua-checksums
+      - enable-auto-merge
+    if: always()
+    steps:
+      - name: Check job results
+        run: |
+          # Check if any required jobs failed
+          if [[ "${{ contains(join(needs.*.result, ','), 'failure') }}" == "true" ]]; then
+            echo "One or more jobs failed"
+            exit 1
+          fi
+          
+          # Check if any jobs were cancelled
+          if [[ "${{ contains(join(needs.*.result, ','), 'cancelled') }}" == "true" ]]; then
+            echo "One or more jobs were cancelled" 
+            exit 1
+          fi
+          
+          echo "All checks passed successfully"

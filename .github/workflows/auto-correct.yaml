@@ -1,0 +1,122 @@
+name: Auto Correct
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/*.yaml'
+      - '.github/workflows/*.yml'
+      - '.github/actions/*/action.yaml'
+      - '.github/actions/*/action.yml'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  auto-correct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Generate token
+        id: generate_token
+        uses: suzuki-shunsuke/github-token-action@350d7506222e3a0016491abe85b5c4dd475b67d1 # v0.2.1
+        with:
+          github_app_id: ${{ secrets.GH_APP_ID }}
+          github_app_private_key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          github_app_permissions: >-
+            {
+              "contents": "write"
+            }
+          github_app_repositories: >-
+            [
+              "${{ github.event.repository.name }}"
+            ]
+
+      - name: Checkout PR branch
+        uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          token: ${{ steps.generate_token.outputs.token }}
+          persist-credentials: false
+
+      - name: Setup aqua
+        uses: ./.github/actions/setup-aqua
+
+      - name: Run pinact
+        run: |
+          echo "Running pinact to pin GitHub Actions to commit hashes..."
+          
+          # Run pinact on workflow files
+          echo "Processing workflow files..."
+          for workflow in .github/workflows/*.yaml .github/workflows/*.yml; do
+            if [ -f "$workflow" ]; then
+              echo "  - $workflow"
+              pinact run "$workflow"
+            fi
+          done
+          
+          # Run pinact on composite action files
+          echo "Processing composite action files..."
+          for action in .github/actions/*/action.yaml .github/actions/*/action.yml; do
+            if [ -f "$action" ]; then
+              echo "  - $action"
+              pinact run "$action"
+            fi
+          done
+
+      - name: Check for changes
+        id: check_changes
+        run: |
+          if git diff --quiet; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::No changes needed - all GitHub Actions are already pinned"
+          else
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::Changes detected - will commit to PR branch"
+            echo "Changed files:"
+            git diff --name-only
+          fi
+
+      - name: Push changes to PR
+        if: steps.check_changes.outputs.has_changes == 'true'
+        env:
+          GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
+        run: |
+          set -euo pipefail
+          
+          echo "::notice::Changes detected, pushing commit to PR branch"
+          
+          # Check if ghcp is available
+          if ! ghcp -v; then
+            echo "::error::ghcp isn't installed. To push a commit, ghcp is required."
+            exit 1
+          fi
+          
+          # Get branch name safely
+          branch="${GITHUB_HEAD_REF:-}"
+          if [ -z "$branch" ]; then
+            branch="$GITHUB_REF_NAME"
+          fi
+          
+          # Commit changes using ghcp
+          # Use null-terminated strings to handle filenames with special characters
+          changed_files=()
+          while IFS= read -r -d '' file; do
+            if [[ "$file" =~ \.(yaml|yml)$ ]]; then
+              changed_files+=("$file")
+            fi
+          done < <(git diff --name-only -z)
+          
+          if [ ${#changed_files[@]} -gt 0 ]; then
+            ghcp commit -r "$GITHUB_REPOSITORY" -b "$branch" \
+              -m "chore: auto-correct GitHub Actions versions" \
+              -m "Automatically pinned GitHub Actions to specific commit hashes for improved security." \
+              "${changed_files[@]}"
+          else
+            echo "::error::No YAML files found to commit"
+            exit 1
+          fi

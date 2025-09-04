@@ -1,0 +1,10 @@
+# actionlint configuration
+# https://github.com/rhysd/actionlint/blob/main/docs/config.md
+
+self-hosted-runner:
+  labels: []
+
+# Configuration variables (add your own if needed)
+config-variables:
+  - GH_APP_ID
+  - GH_APP_PRIVATE_KEY

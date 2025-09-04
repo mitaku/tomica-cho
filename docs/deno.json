@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "build": "deno task lume",
+    "serve": "deno task lume -s --port 8080",
+    "lume": "echo \"import 'lume/cli.ts'\" | deno run -A -",
+    "clean": "rm -rf _site .cache pagefind _bin"
+  },
+  "imports": {
+    "lume/": "https://deno.land/x/lume@v3.0.5/"
+  }
+}

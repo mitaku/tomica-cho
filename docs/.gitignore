@@ -1,0 +1,12 @@
+# Lume build output
+_site/
+.cache/
+
+# Pagefind search index
+pagefind/
+
+# Pagefind binary
+_bin/
+
+# Deno lock file (optional, can be committed for reproducible builds)
+# deno.lock

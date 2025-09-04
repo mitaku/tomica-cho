@@ -1,0 +1,161 @@
+#!/usr/bin/env bash
+# =====================================================
+# プロジェクト環境変数設定
+# =====================================================
+# このファイルを .envrc にコピーして使用してください：
+# cp .envrc.sample .envrc
+# direnv allow
+# =====================================================
+
+# -----------------------------------------------------
+# プロジェクト基本設定
+# -----------------------------------------------------
+export PROJECT_NAME="my-project"
+export PROJECT_VERSION="0.1.0"
+export ENVIRONMENT="development"  # development, staging, production
+
+# -----------------------------------------------------
+# 開発環境設定
+# -----------------------------------------------------
+# Node.js
+export NODE_ENV="${ENVIRONMENT}"
+export NODE_OPTIONS="--max-old-space-size=4096"
+
+# Python
+export PYTHONPATH="${PWD}:${PYTHONPATH}"
+export PIPENV_VENV_IN_PROJECT=1
+
+# Go
+export GOPATH="${HOME}/go"
+export PATH="${GOPATH}/bin:${PATH}"
+
+# -----------------------------------------------------
+# ローカル開発用ポート設定
+# -----------------------------------------------------
+export APP_PORT="3000"
+export API_PORT="8080"
+export DB_PORT="5432"
+export REDIS_PORT="6379"
+
+# -----------------------------------------------------
+# データベース設定
+# -----------------------------------------------------
+export DATABASE_URL="postgresql://user:password@localhost:${DB_PORT}/${PROJECT_NAME}_${ENVIRONMENT}"
+export REDIS_URL="redis://localhost:${REDIS_PORT}/0"
+
+# -----------------------------------------------------
+# API設定
+# -----------------------------------------------------
+export API_BASE_URL="http://localhost:${API_PORT}"
+export API_VERSION="v1"
+export API_TIMEOUT="30000"
+
+# -----------------------------------------------------
+# 認証・セキュリティ
+# -----------------------------------------------------
+export JWT_SECRET="your-jwt-secret-here"
+export SESSION_SECRET="your-session-secret-here"
+export API_KEY="your-api-key-here"
+export ENCRYPTION_KEY="your-encryption-key-here"
+
+# -----------------------------------------------------
+# 外部サービス設定
+# -----------------------------------------------------
+# GitHub
+export GITHUB_TOKEN=""
+export GITHUB_ORG=""
+export GITHUB_REPO="${PROJECT_NAME}"
+
+# AWS
+export AWS_REGION="ap-northeast-1"
+export AWS_ACCESS_KEY_ID=""
+export AWS_SECRET_ACCESS_KEY=""
+export AWS_S3_BUCKET="${PROJECT_NAME}-${ENVIRONMENT}"
+
+# Google Cloud
+export GOOGLE_APPLICATION_CREDENTIALS=""
+export GCP_PROJECT_ID=""
+
+# OpenAI / Claude
+export OPENAI_API_KEY=""
+export ANTHROPIC_API_KEY=""
+
+# -----------------------------------------------------
+# ログ設定
+# -----------------------------------------------------
+export LOG_LEVEL="debug"  # debug, info, warn, error
+export LOG_FORMAT="pretty"  # pretty, json
+export LOG_OUTPUT="stdout"  # stdout, file
+
+# -----------------------------------------------------
+# 機能フラグ
+# -----------------------------------------------------
+export FEATURE_NEW_UI="false"
+export FEATURE_BETA_API="false"
+export FEATURE_DEBUG_MODE="true"
+
+# -----------------------------------------------------
+# ビルド・デプロイ設定
+# -----------------------------------------------------
+export BUILD_NUMBER="${BUILD_NUMBER:-local}"
+export GIT_COMMIT="$(git rev-parse --short HEAD 2>/dev/null || echo 'unknown')"
+export BUILD_DATE="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+# -----------------------------------------------------
+# ツール固有の設定
+# -----------------------------------------------------
+# Docker
+export COMPOSE_PROJECT_NAME="${PROJECT_NAME}"
+export DOCKER_BUILDKIT=1
+
+# Terraform
+export TF_VAR_project_name="${PROJECT_NAME}"
+export TF_VAR_environment="${ENVIRONMENT}"
+
+# -----------------------------------------------------
+# カスタム関数・エイリアス
+# -----------------------------------------------------
+# プロジェクト用のカスタムコマンドを定義
+project_root() {
+  echo "${PWD}"
+}
+
+# 環境変数の確認
+check_env() {
+  echo "🔍 Environment Variables Check"
+  echo "=============================="
+  echo "PROJECT_NAME: ${PROJECT_NAME}"
+  echo "ENVIRONMENT: ${ENVIRONMENT}"
+  echo "NODE_ENV: ${NODE_ENV}"
+  echo "API_BASE_URL: ${API_BASE_URL}"
+  echo "DATABASE_URL: ${DATABASE_URL}"
+  echo "=============================="
+}
+
+# -----------------------------------------------------
+# direnv固有の設定
+# -----------------------------------------------------
+# パスの拡張
+PATH_add bin
+PATH_add scripts
+
+# ローカルバイナリの追加
+if [[ -d "node_modules/.bin" ]]; then
+  PATH_add node_modules/.bin
+fi
+
+# Python仮想環境の自動アクティベート
+if [[ -d ".venv" ]]; then
+  source .venv/bin/activate
+fi
+
+# aquaのパス設定（既にdevcontainerで設定済みだが、ローカル用）
+if [[ -d "${HOME}/.local/share/aquaproj-aqua/bin" ]]; then
+  PATH_add "${HOME}/.local/share/aquaproj-aqua/bin"
+fi
+
+# -----------------------------------------------------
+# 起動時メッセージ
+# -----------------------------------------------------
+echo "✨ Project environment loaded: ${PROJECT_NAME} (${ENVIRONMENT})"
+echo "💡 Run 'check_env' to verify environment variables"

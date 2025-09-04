@@ -1,0 +1,18 @@
+version: "3"
+
+tasks:
+  daily:
+    desc: "ClaudeCode daily usage"
+    cmd: pnpm dlx ccusage@latest daily
+  monthly:
+    desc: "ClaudeCode monthly usage"
+    cmd: pnpm dlx ccusage@latest monthly
+  blocks:
+    desc: "ClaudeCode blocks usage"
+    cmd: pnpm dlx ccusage@latest blocks
+  session:
+    desc: "ClaudeCode session usage"
+    cmd: pnpm dlx ccusage@latest session
+  live:
+    desc: "ClaudeCode live usage"
+    cmd: pnpm dlx ccusage@latest blocks --live

@@ -1,0 +1,14 @@
+version: "3"
+
+vars:
+  VIBE_KANBAN_PORT: 8080
+
+tasks:
+  start:
+    desc: Start Vibe-Kanban on port {{.VIBE_KANBAN_PORT}}
+    cmd: npx vibe-kanban
+    env:
+      PORT: "{{.VIBE_KANBAN_PORT}}"
+    preconditions:
+      - sh: command -v npx
+        msg: npx is not installed. Please install Node.js

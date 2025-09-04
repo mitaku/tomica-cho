@@ -1,0 +1,12 @@
+version: "3"
+
+tasks:
+  markdown:
+    desc: PrettierでMarkdownファイルをフォーマット
+    cmds:
+      - npx prettier --write "**/*.md"
+
+  markdown:check:
+    desc: PrettierでMarkdownファイルのフォーマットチェック（CIで使用）
+    cmds:
+      - npx prettier --check "**/*.md"

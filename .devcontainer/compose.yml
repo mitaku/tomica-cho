@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  workspace:
+    image: mcr.microsoft.com/devcontainers/base:debian-12
+    command: sleep infinity
+    volumes:
+      - claude-code-bashhistory:/commandhistory
+      - claude-code-config:/home/vscode/.claude
+      - ../:/workspace:delegated
+    environment:
+      - TZ=Asia/Tokyo
+      - NODE_OPTIONS=--max-old-space-size=4096
+      - CLAUDE_CONFIG_DIR=/home/vscode/.claude
+      - POWERLEVEL9K_DISABLE_GITSTATUS=true
+    working_dir: /workspace
+    tty: true
+volumes:
+  claude-code-bashhistory:
+  claude-code-config:

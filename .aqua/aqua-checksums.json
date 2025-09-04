@@ -1,0 +1,764 @@
+{
+  "checksums": [
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.14/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "281EA18A5778099F7EDEEE0A7B20671D14918782DE153604C939486F2B8A2791",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.14/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "D492D433D8EA87A4051C3F071ED04F13F8F001AA782E2E8192EAA5143E9A6F39",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.14/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "567D98B0C541A68DF8AAA2C3214242C4070068B2EDAEA1BE376A4C0FA348BDF1",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.14/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "3F68AB95D2856E6B238E0E3F4255A723CCDC2CF1D4B8E53F5A4F5A47B645DC72",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.14/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "E018287FB321C3C633DF2B622C2CF53042CAA5C4C43A4CA6431BCB38E0685FA4",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.15/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "103367962C5CB00BF7370D84CBAA3FEC5A9807BE9CC833EA9D8EEA400C119FA2",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.15/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "23EA21A05C62C4C307CE691F29BFF2F15C94C4F07F2B83D9B356F0664BC8B3A2",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.15/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "2BBEF70982E97DFC36454DE173F35EC1A5E83AE11E3885DF6A50DB3FD76171CB",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.15/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "459D95892A5CC5C21779532F4F41B9238594B79E312A5142DA2148ECFA10E705",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.15/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "D0FEC58F3124E05E0A1AF0F6541ABFCE4333253CDAF23C7B6BB2E6128BF138EA",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.4/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "EF6785DF8C23232CE6209C04ACEFD0C0D2FFB3A3BA0EEF16422BDFE99A059105",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.4/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "D194E457BA2C9F4E737EE9919C66465E0297D956B6C7121B61D37B98E15A694C",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.4/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "14E5309F182D1A92CF6C82F5891A0A0DC1CD5D46627171EAA1E84FA2B7E0AFC3",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.4/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "817C50C80229F88DE9699626EE3774C0CCEED86099663E8FB00C5FFAE7EA911C",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.4/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "4E16694FCC20A94136AF70FB1449E8817150896AF0339B6B28DFB6D006CD8116",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.5/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "467E875AC84AC2155F048B56E33741D7DEE6F02369048D5B6C05B74B745411E2",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.5/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "400771C1136C9D5CF624BB1695B08D46A4E4E0FC2C9B8897E7BE950AC5E00AE0",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.5/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "9EE5B34975AB4659345FC96CC08098D7EC871CDFA969A5774894BCAEBDAF3B58",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.5/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "898049E2DB4A92E59BF1DA7E14CAD9B5AFADB7D0CF9DD55A5274825290F7BA6D",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.5/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "64AEC5C2FA8255D19FF20480AFB6445E29BE94628C58A429C131F5C60BD990B5",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.6/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "15269226C753F01137B5A35C79E59AB46D8AAB25A242641FDC4003A6D0A831FF",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.6/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "D78076C7E0DFCD3580736C11E009EF856BD13015F00406E3DED1FC895E2104BA",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.6/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "4B1DA363D8913A85A4A40DF6620AE800B16C62BEB54F60B1D336432644CB12BB",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.6/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "F7ED402EA1E4D7FB2B2490E1A097E9849BFDAAA689521D290BDCE5478DB0428F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.6/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "0D89CFFAE3AD1C4AE2D4DA06F71AD4539974185A31F7C196A6151B400BF84039",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.8/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "9DE9365997D7579D27CDBC132883343B3C47ADD16804F11BE679375037DEC33A",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.8/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "FB7785D31A64F416EF67292BA3717781EF4EB1D6F93B6E30715D9127E862DE2B",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.8/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "3346A3D4A45D7457DAFADCC1715E8E529E5B65C27AABA2417DB4B0B32A8CBAC6",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.8/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "AC76B826E5BA70C7A041E9EE344CBCBA2919CDD3010FFF7F1A83B7864911633E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.8/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "80EE2BDE42E1CC39C59AE8A3A20F5B73127B90ECE009EF7BDD13AB189FF0C353",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.9/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "C233BEE389C15FDEF09A6028DB61CC54A12E6171F27D6D9C018EEDCA5BBBD011",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.9/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "FB1F2800BFD0BC9A121269E276653899C726D81CD08D6299F0FB34B4B0D61FCF",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.9/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "27FE8645C2599B672C3A6C865131A3D916EED9A3BA7CFF5A0B863E01A473DF66",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.9/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "B08D68A0D86E4D0D1B5FA439FFA73AC90DF2305C595F617BA9D9B5E8740A8EFB",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.8.9/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "6BB907345F9100978D3529C8A5B2CBB4E831080909C51A5BFF714B491251303E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.0/gh_2.76.0_linux_amd64.tar.gz",
+      "checksum": "BC46A0F43FA357CDFCFFC77F92A48303F5BACD97CF3E59A807DA2682CA4126DA",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.0/gh_2.76.0_linux_arm64.tar.gz",
+      "checksum": "F09E870529DDAEB6EA015A9AB867DF019A913FB6D2FDA4F15E80003828A439FC",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.0/gh_2.76.0_macOS_amd64.zip",
+      "checksum": "2F041410D27FFB60CC9ACEAF4219C19CA1A99F9230180004B47DA21B1F41F8AD",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.0/gh_2.76.0_macOS_arm64.zip",
+      "checksum": "678E976B72C453E13131409B12794859C58F0750F75DC1C71B57601E247B6F01",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.0/gh_2.76.0_windows_amd64.zip",
+      "checksum": "DDCB6E76D93496D095B34DFA3B3686DC4C1A212A8833C2BC4F0695E144108221",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.0/gh_2.76.0_windows_arm64.zip",
+      "checksum": "2E769823ABFCC80AB221FE2D3F8B0CDDC4F49FCABC32D9912851166FDE228A15",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.1/gh_2.76.1_linux_amd64.tar.gz",
+      "checksum": "18367CA38B4462889AE38FBA6A18C53A4C2818B6AF309BBE53D0810BB06036E9",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.1/gh_2.76.1_linux_arm64.tar.gz",
+      "checksum": "FC6352CD6A710FB34E92F4771801A2F0A9E14B4E354645FB74E7453EF766E462",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.1/gh_2.76.1_macOS_amd64.zip",
+      "checksum": "43A497840A977A8CF7B4AD15CF08D786920B09AC020D53A839B36F2103D6E5DE",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.1/gh_2.76.1_macOS_arm64.zip",
+      "checksum": "896EB1BE25926DB57A301859F6F13D65E07C82B26D6EB11A8D7BD3B24220498C",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.1/gh_2.76.1_windows_amd64.zip",
+      "checksum": "0182717DA28B16157A3DDF1C76875AB9B7856D2AEE2257AC6286EC3DA88B466A",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.1/gh_2.76.1_windows_arm64.zip",
+      "checksum": "30FDF8922B348168C6E911B8395237D797600016E2F6A434F44206A35C1A7472",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.2/gh_2.76.2_linux_amd64.tar.gz",
+      "checksum": "62544B0F3759BBF1155C0AC3D75838B5FE23D66DFB75CF8368F84FFF8F82B93E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.2/gh_2.76.2_linux_arm64.tar.gz",
+      "checksum": "A77F6D709C5100CDA8E9BBB8D8B7143120121233D9102BA2F2BC254134DB18DC",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.2/gh_2.76.2_macOS_amd64.zip",
+      "checksum": "A8D27429A00F50AE3318FC75A9ED1E8400932C109A657E1570467EAB76F6C419",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.2/gh_2.76.2_macOS_arm64.zip",
+      "checksum": "43CEA90FBD5D3B607B6125082F4A5FAF7D5FC2E548D3D349A3B0310706A4F878",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.2/gh_2.76.2_windows_amd64.zip",
+      "checksum": "8A4BECBAD76E44BD59552D57654809AA1700D7C43C7499897A57CBBFBABE62FC",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.76.2/gh_2.76.2_windows_arm64.zip",
+      "checksum": "E11B0BD787D95EEE6A96DD2B8A41A11FC0919E48F0E0C7DE181B67698F8BA183",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.78.0/gh_2.78.0_linux_amd64.tar.gz",
+      "checksum": "AC309F70C5D6B122C82E6138CE82CB65CA5D8595CC09D11751FBC4E3907E1A05",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.78.0/gh_2.78.0_linux_arm64.tar.gz",
+      "checksum": "9E3CA75B227A5503F6EF92C4B8B6DBF94E34BFDD8069AC0F16B8739856EBBA7B",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.78.0/gh_2.78.0_macOS_amd64.zip",
+      "checksum": "324F2647F81A9A23934E8F8A969B10D471C398076D027F2DCF9BDC97931ADEF1",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.78.0/gh_2.78.0_macOS_arm64.zip",
+      "checksum": "62290B0DBC9965EBBC20D2B481FE83AA167FADC28E0D81A5D93EEC6EFC9D3B72",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.78.0/gh_2.78.0_windows_amd64.zip",
+      "checksum": "6EAC4787B332656AECDECD0B35A674385E185121CDF603AD71A0EF6355D36502",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.78.0/gh_2.78.0_windows_arm64.zip",
+      "checksum": "7B792C42CC364C1D7A28D432877C3251EC676BF9575B06E95E71AC6F8DA27807",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.2/deno-aarch64-apple-darwin.zip",
+      "checksum": "732F3CE50DC64A63972CA4EFB48679299C01663CE918F710D695A68CE5F4C936",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.2/deno-aarch64-unknown-linux-gnu.zip",
+      "checksum": "4A3218E3CA99F2ABBC41D20691BCA7942D18EBCB01DB6B4389CBB91EABF1055F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.2/deno-x86_64-apple-darwin.zip",
+      "checksum": "FA47EB72B8D1F3499A7FB3E6C7BBCD3B1E6407112BB03FAFD40AA8038A54B93E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.2/deno-x86_64-pc-windows-msvc.zip",
+      "checksum": "5A8C816F6E720378A74C2567679BA2A799C815B8C2FFC06B0E71DA6C2A9BF189",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.2/deno-x86_64-unknown-linux-gnu.zip",
+      "checksum": "D84778633215B7CB93CF7690860D6241F632B087BD2A19DE12CD410E6B2E157A",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.3/deno-aarch64-apple-darwin.zip",
+      "checksum": "FB5CC12A2001AB11CFC2240BA705C7FDDA9CB58154C59D6C0EE3330E569ED328",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.3/deno-aarch64-unknown-linux-gnu.zip",
+      "checksum": "93EAE794E4122EDD88AE5602FA3D4919D23C9BA1AF0FBB3AA78FB1D6C0423116",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.3/deno-x86_64-apple-darwin.zip",
+      "checksum": "CF1D57045230377B8DD764A6B3F33325C82293F9003CFE60DD9CD7A655E186F5",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.3/deno-x86_64-pc-windows-msvc.zip",
+      "checksum": "C58E3545E59D3FA9FD608A8F8E4A162EAA9FA137DE3F0D4740321ABEC40357C9",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.3/deno-x86_64-unknown-linux-gnu.zip",
+      "checksum": "6AC18C7D95BEDCE23477ADACCC2BEECCDAB05123FD1D7488BD62DFF805D42F74",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.4/deno-aarch64-apple-darwin.zip",
+      "checksum": "AA6D97661F1EDD5F74B70164BE893171F57C213AD06A2E9E663FB803707645C0",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.4/deno-aarch64-unknown-linux-gnu.zip",
+      "checksum": "F8ED0F4CC09C7B84B7453F53B365B5EF9F06A72DCF6FF1311EE82B48979F1548",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.4/deno-x86_64-apple-darwin.zip",
+      "checksum": "C986A55B9AD9BF5F62A98239DC31D03BD83E93BDBC9052FB9EBE360553BF88EF",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.4/deno-x86_64-pc-windows-msvc.zip",
+      "checksum": "55CF2A21A7C1E80AFD8CFB5866655F17CF4650552596F4730117B96101C2B331",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.4/deno-x86_64-unknown-linux-gnu.zip",
+      "checksum": "E52B05627EE9C99A166624E491FBAA6EDF2A4472601D736DF113B6AC977FCE19",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.5/deno-aarch64-apple-darwin.zip",
+      "checksum": "D21374DC6AA02B493467EC2F6D865CAB95CFFEBB89AAB242DC1ACF95274681EE",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.5/deno-aarch64-unknown-linux-gnu.zip",
+      "checksum": "4E3E86739FE527C6891DBFA73799A5EC1B11F45898AAEBF73BF3247C2E6A53DD",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.5/deno-x86_64-apple-darwin.zip",
+      "checksum": "CD46E3D5C06FBD21EF12742DEF67CC12EF83A2F99D44E00419615F99DE056574",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.5/deno-x86_64-pc-windows-msvc.zip",
+      "checksum": "9D89DD28951E4176A8C7643DC98401757E1FF0F83585F25921496195B3669C08",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/denoland/deno/v2.4.5/deno-x86_64-unknown-linux-gnu.zip",
+      "checksum": "6F9D8115BB3DF582C0C5674507E906323B680BE0F0B15E735D0CD5EC6BE44444",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.darwin-amd64",
+      "checksum": "24FB9CE48B563D7E9FBDD3A4E3E836941654A31CE3E67EBA9EAAFC3DCD8AE73B",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.darwin-arm64",
+      "checksum": "4F569F3A36732BFD8B8FEA7BFCC6AD87A59745C109022164D0CA4832451D5369",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.linux-amd64",
+      "checksum": "1F1B93DD6F38523FDE26DFAC96151EF9D31A374E3005CD3345FB93555AE0C9B5",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.linux-arm64",
+      "checksum": "2A9CEF8D73521D6A3EC3F2871C4B747B8C4CC038628C1B57A7EFA42B393A2D82",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.windows-amd64",
+      "checksum": "D96FC8B7CF020C2D4C1DBBC2CCEC5FD1CAB05B51C491F02C8527A7FA6C50A1CD",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/direnv/direnv/v2.37.1/direnv.windows-arm64",
+      "checksum": "6802F722F5EF12562D6E3E15C26F39E34B337E5BE12EA22F17284552CD782298",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.0/task_darwin_amd64.tar.gz",
+      "checksum": "7BB354C0CEB01D9256373749CC7155D33DE7234587FBBAB4D985EE77C0414274",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.0/task_darwin_arm64.tar.gz",
+      "checksum": "CFBFE894AE1987A378AF50230C9B60EC62A072093E96D217C1E5DD9F4B108FBE",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.0/task_linux_amd64.tar.gz",
+      "checksum": "D6C9C0A14793659766EE0C06F9843452942AE6982A3151C6BBD78959C1682B82",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.0/task_linux_arm64.tar.gz",
+      "checksum": "3B2A79A5372E3806C4B345BDFB4A1A1A93A287A58804986BB57B16665DB5DB22",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.0/task_windows_amd64.zip",
+      "checksum": "DB39C209F677C8F1513BEC1B22C0997131D56E252DB0A2D57208414C96AD9056",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.0/task_windows_arm64.zip",
+      "checksum": "E2CF946B4352626B4635E87EC8F2D65734B7F08A4EEF2187E02F1D99CB2F1012",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.1/task_darwin_amd64.tar.gz",
+      "checksum": "3544805F14E6FDB216610339F839D1A882C700D7AC18FCBFF79CBFCDC5E8A47E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.1/task_darwin_arm64.tar.gz",
+      "checksum": "0784902E0A531CB4A9A4D91FC6235F344AFDAB963EE08042635E9B020EB72350",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.1/task_linux_amd64.tar.gz",
+      "checksum": "62969D22BEE5EA8950CC64A30CC7EB278F89AD67683132E728841457AAE523C1",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.1/task_linux_arm64.tar.gz",
+      "checksum": "06F390BBC1545997BC08920B51741DD2142713CFDEF748E5B17E9F68AA042BBD",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.1/task_windows_amd64.zip",
+      "checksum": "0A43E2EC91C7E010D5BEDFE25FFF5CF8370931DFA103B4B8332290EA204F93B2",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.44.1/task_windows_arm64.zip",
+      "checksum": "68B4301C67E4B598F8F32A7F53804439BC09018C810C954F03AEB47E7ACB0532",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/int128/ghcp/v1.15.0/ghcp_darwin_amd64.zip",
+      "checksum": "BBFC2198A03E72724D8D4A69290C63EE795A7272C94E23CDDB723A389B49E03E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/int128/ghcp/v1.15.0/ghcp_darwin_arm64.zip",
+      "checksum": "9C5098814639EC85BCE76283980B6E8CBDA9CFBA334C360F542F993800D0C507",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/int128/ghcp/v1.15.0/ghcp_linux_amd64.zip",
+      "checksum": "7793962CE99E3CE153A691565D6904743995D922F8D452427C5EC066BD71E0D0",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/int128/ghcp/v1.15.0/ghcp_linux_arm64.zip",
+      "checksum": "BF2D2B54A848A1C10AA751D52F7FA5AF3E147A459514522C5A0A1FA8A43457CE",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/int128/ghcp/v1.15.0/ghcp_windows_amd64.zip",
+      "checksum": "F6E3A8296EC17CDB3092660DFCA3781D53644E0D05B5706A9B00076C11FB6CEC",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.2.21/bun-darwin-aarch64.zip",
+      "checksum": "FD886630BA15C484236AD5F3F22B255D287C3EEF8D3BC26FC809851035C04CEC",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.2.21/bun-darwin-x64.zip",
+      "checksum": "D84602F55BF72C45D5733E59C511C88598509FB44213EF0713A96A020D2B5F85",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.2.21/bun-linux-aarch64.zip",
+      "checksum": "0E4C9E54876A160E91812AE3C62D36CFBD68F20E158CB732F63A0D6B7594287B",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.2.21/bun-linux-x64.zip",
+      "checksum": "594F454D51CE57199D4320C85CBD495BE9C054EF17AAEBCA5E6C908ABFDA6179",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.2.21/bun-windows-x64.zip",
+      "checksum": "E157AA52DE88D4652A03A9DF26FD4A3E96CA8229C5AF0ED6F64EB22B1FD20B33",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.7/actionlint_1.7.7_darwin_amd64.tar.gz",
+      "checksum": "28E5DE5A05FC558474F638323D736D822FFF183D2D492F0AECB2B73CC44584F5",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.7/actionlint_1.7.7_darwin_arm64.tar.gz",
+      "checksum": "2693315B9093AEACB4EBD91A993FEA54FC215057BF0DA2659056B4BC033873DB",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.7/actionlint_1.7.7_linux_amd64.tar.gz",
+      "checksum": "023070A287CD8CCCD71515FEDC843F1985BF96C436B7EFFAECCE67290E7E0757",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.7/actionlint_1.7.7_linux_arm64.tar.gz",
+      "checksum": "401942F9C24ED71E4FE71B76C7D638F66D8633575C4016EFD2977CE7C28317D0",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.7/actionlint_1.7.7_windows_amd64.zip",
+      "checksum": "7F12F1801BCA3D480D67AAF7774F4C2A6359A3CA8EEBE382C95C10C9704AA731",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/rhysd/actionlint/v1.7.7/actionlint_1.7.7_windows_arm64.zip",
+      "checksum": "76E9514CFAC18E5677AA04F3A89873C981F16A2F2353BB97372A86CD09B1F5A8",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/ghalint/v1.5.3/ghalint_1.5.3_darwin_amd64.tar.gz",
+      "checksum": "26B0E7F47F848EE17F7829D80CB75A8B6A77D87EADB3423A57B5FF5916DBEF24",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/ghalint/v1.5.3/ghalint_1.5.3_darwin_arm64.tar.gz",
+      "checksum": "F5D463AEE96EA2485903218A12143478A517C084F94A3F5CA47F1D90440B4ADB",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/ghalint/v1.5.3/ghalint_1.5.3_linux_amd64.tar.gz",
+      "checksum": "5FD6696E6F736750B60A67F0C7F7E43642BDA15348D55D261C4D386940A1C02F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/ghalint/v1.5.3/ghalint_1.5.3_linux_arm64.tar.gz",
+      "checksum": "40F870601461EF2FC4F5F3DF25EB79EC49506ABF1C45A0E4D02BBED0E1A88A5E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/ghalint/v1.5.3/ghalint_1.5.3_windows_amd64.zip",
+      "checksum": "3E6E644581EA3B947F7D1FAA6D2A4BBAC2AC19249F6E8AB29A808FD4BA4ADD47",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/ghalint/v1.5.3/ghalint_1.5.3_windows_arm64.zip",
+      "checksum": "50A45BA46F9E2C51509F83B04C7F1869BD23CA39B2EFD3CA7106E6D0076EF199",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.3.2/pinact_darwin_amd64.tar.gz",
+      "checksum": "90D1DD7267926AD8D65A55995DDAE5BC8EF1E5B1C8691DA59F35EE98670D9E69",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.3.2/pinact_darwin_arm64.tar.gz",
+      "checksum": "20ECF390E5F4C2EC0C20F76CA69155FD5526515F5365D2C4C5D50453B8962097",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.3.2/pinact_linux_amd64.tar.gz",
+      "checksum": "4535B1DB78E419241DFBE82B2B1EAFD0CC8D72EB8F6217180038D7A9E54AF4EC",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.3.2/pinact_linux_arm64.tar.gz",
+      "checksum": "995F0CDEF5A4F18401825371668FFEB915D7633A41FA086F92C6FB459EABA32D",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.3.2/pinact_windows_amd64.zip",
+      "checksum": "4FD1A856E0D37C4A57C0A7DCE55FD46E5D3F9E0B877064C212336EA49B601402",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.3.2/pinact_windows_arm64.zip",
+      "checksum": "F52232F0E1DF1ACE9742903460AE09F3D7074EAF960152DCAD595C5135F37BE5",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.1/pinact_darwin_amd64.tar.gz",
+      "checksum": "97CDBD4BA2A0D6BDDFA0BC26623562FFF6F26BCAAAC25B4A133A55F48EB4A076",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.1/pinact_darwin_arm64.tar.gz",
+      "checksum": "E3A5E2C22F13D12865EFC49C21B16435A51DC6F6FABB8C6CDE756265A0F9D085",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.1/pinact_linux_amd64.tar.gz",
+      "checksum": "A805F69671F9713313DA6BF870BAAB29C320B3F4FE304220EBB24A63A2234347",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.1/pinact_linux_arm64.tar.gz",
+      "checksum": "5F7570C541F572296EFBB6544DFA5E44D1D8D6ACA6F2113D7AD44EA72A0C2F9F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.1/pinact_windows_amd64.zip",
+      "checksum": "E60D8558EA267EC2E9E8276577CC6217378EE2BEBC3743EA19C040A460259CA4",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.1/pinact_windows_arm64.zip",
+      "checksum": "11AA6EAFC587BBF93748E54DFDFC1695DC0E000882A533595BCC0BAA760D1AFF",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.2/pinact_darwin_amd64.tar.gz",
+      "checksum": "5E2A94BC37BDAEF84F409B0B811F4E56EBFFFAE227624B86D58A172085AB73AA",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.2/pinact_darwin_arm64.tar.gz",
+      "checksum": "354811A84886C99422269B39DEEC399C8A42CE97FCF2E586C4F2F6B57E1E63EE",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.2/pinact_linux_amd64.tar.gz",
+      "checksum": "CF2F26FF37F195FADB7E5368CD618733107F7EA92C808CA4256521FC4BD6EA4F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.2/pinact_linux_arm64.tar.gz",
+      "checksum": "CF109ED679276D60414366719EA721744F75F7E27F6F7B8394C66F3412F86A64",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.2/pinact_windows_amd64.zip",
+      "checksum": "34715E03474BD94E9A873450771A0E78B369F17DBA580E7134C19728BFBA5846",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v3.4.2/pinact_windows_arm64.zip",
+      "checksum": "9DFC4477E4BC0DEB16B53A597F5759C04DB3BD37B2424CEE8644890A1F5D4B5B",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.390.0/registry.yaml",
+      "checksum": "9476D1CA149FD73B0240F428F8AC840AB52FC477FE824DABA5335CDD627079AF",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.392.0/registry.yaml",
+      "checksum": "65AB083807B839F5FEF5570C2692A1B1E26DB26D035634E1E3CE7B6F9DE4C548A8846DA8C0A756D31C267E1A82A981F4D9FE2C865C22D67E55A10EBF09AE0212",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.393.0/registry.yaml",
+      "checksum": "01C201E9CA4837D5161950B52B5F6CEF27CF2C09E64D5A5FEEC4438E37D73D83B141542BB48C41616978D50C0481CA579D6297CE7799FE2B8B9F0D20E7D5BC1F",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.395.0/registry.yaml",
+      "checksum": "0613584D5E0AA47779B2A53DAA30565651F06B49F9E3221FF2B0E062D5805F4DD66995E5F11A43B756ACA97A61636B59BAC3EBF3BE176C3B191ECD37DDE97E1E",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.396.0/registry.yaml",
+      "checksum": "4D4906B4D3EDABCAC738262DF9A3B392418EA51DE48D0F71776C751235D910BF497954537DC5BAF44F2F68EF27F58283C89EC584A217E39DA0705D7E89B7CAEB",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.397.0/registry.yaml",
+      "checksum": "D1DF243740112760AA0F76C8EB71B124BB6E4D2BF75F352322252E8A53C8ED2CC4A6A9A533C9281A42CF019046EF7BE91932C9590AD765FF997A258F1A8DA222",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.398.0/registry.yaml",
+      "checksum": "7ECB8D2982D9147B59B8EE0FD7F01EEAEAA542BC9AD2A6E57E3FF250CB9FA8233347CC963ACC5BE4E0527B4E6967DA88613D99952B0BC42CCBE7C0FC60C562C5",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.399.0/registry.yaml",
+      "checksum": "DFBC63D519DB05196B401F933FDE8BF71722BACEDA3647601C0E0418DF6D7E6C12F49608D0ACBE53D2F50DA34CC68F2E1D722D8BA2257F72FECB6D0D53FECFDC",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.400.0/registry.yaml",
+      "checksum": "56A968A46F4C5AF4B3C6B8961DEAC4E09939E6F0B5F1CC7CD2AF56D6BF7BAAB32FE8D2F85EFFDD4695C0044C79A772908E97AD1F780990C0E909342A76D5C083",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.401.0/registry.yaml",
+      "checksum": "B904B08DD7FDF0CF2D15629CC33201EEDD580AA30F1ED75DCB76BA1CF0DC7F4C6E349E9833DE02B5BA90C620F6B1A0F386A40B3730F3B23DC0EABC16CB9A2D86",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.403.0/registry.yaml",
+      "checksum": "C210231A6A6933A776DA17DC064E065FB6E07C73933D6BA03A0CACE11DF2ABF899A4CEEF47F1382120F8D745B9A1E97A2D24C40260B769EE0221B07C7021AB7C",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.404.0/registry.yaml",
+      "checksum": "412C30FEB64F87BAC279534D709DFBA8A747CD59B5566D89DAC47E97005029927F58C12990420F6AF65049C90376295CED118A7EC27227E3DEA6095CCAB5ABE7",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.405.0/registry.yaml",
+      "checksum": "D799403B03BDE217A3781109BA756E3077DDF566D8D87C02CB70C8E8B5619AF8D1FB78C3D64EF407D3E19C5764F4029CECC0CA3A8249A85077178FDD4C99D355",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.407.0/registry.yaml",
+      "checksum": "42EAEACA57BFA53BD71C31B71249137B164C6335D001C50D6C4BB384C47E5E2DE24AF3E85D34801692B86F1C5212CA280CA2B81843F1A684C821820CA1703D38",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.407.2/registry.yaml",
+      "checksum": "40BD13444BE5BF76F3FD94404CB5DFA56DBA35445AB6F50DC12BD97E68D2DC1B726659A949A765F3B8717539D0B7EAF33459C4E8C990F5A5C1E6647549096009",
+      "algorithm": "sha512"
+    }
+  ]
+}

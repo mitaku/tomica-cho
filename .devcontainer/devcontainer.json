@@ -1,0 +1,112 @@
+{
+  "name": "${localWorkspaceFolderBasename}",
+  "service": "workspace",
+  "workspaceFolder": "/workspace",
+  "dockerComposeFile": ["./compose.yml"],
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": true,
+      "installOhMyZsh": true,
+      "installOhMyZshConfig": true,
+      "configureZshAsDefaultShell": true
+    },
+    "ghcr.io/devcontainers-extra/features/zsh-plugins:0": {
+      "plugins": "zsh-autosuggestions zsh-syntax-highlighting",
+      "omzPlugins": "https://github.com/zsh-users/zsh-autosuggestions.git https://github.com/zsh-users/zsh-syntax-highlighting.git"
+    },
+    "ghcr.io/devcontainers/features/git:1": {
+      "version": "latest",
+      "ppa": "false"
+    },
+    "ghcr.io/aquaproj/devcontainer-features/aqua-installer:0.1.5": {
+      "aqua_version": "v2.53.9"
+    },
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+  "remoteUser": "vscode",
+  "updateRemoteUserUID": true,
+  "mounts": [
+    {
+      "source": "${localWorkspaceFolder}/.local/share/vibe-kanban",
+      "target": "/home/vscode/.local/share/vibe-kanban",
+      "type": "bind"
+    }
+  ],
+  "remoteEnv": {
+    "PATH": "/home/vscode/.local/share/aquaproj-aqua/bin:${containerEnv:PATH}",
+    "AQUA_CONFIG": "${containerWorkspaceFolder}/.aqua/aqua.yaml"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        // Yaml
+        "redhat.vscode-yaml",
+        // Markdown
+        "DavidAnson.vscode-markdownlint",
+        "yzhang.markdown-all-in-one",
+        "bierner.markdown-mermaid",
+        // Git
+        "eamodio.gitlens",
+        // Other useful extensions
+        "streetsidesoftware.code-spell-checker"
+      ],
+      "settings": {
+        "terminal.integrated.fontFamily": "MesloLGM Nerd Font",
+        "terminal.integrated.fontLigatures.enabled": true,
+        "terminal.integrated.defaultProfile.linux": "zsh",
+        "terminal.integrated.profiles.linux": {
+          "zsh": {
+            "path": "zsh",
+            "icon": "terminal-ubuntu"
+          }
+        },
+        // JSON Schema
+        "json.schemaDownload.enable": true,
+        // Markdown
+        "[markdown]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode",
+          "editor.formatOnSave": true,
+          "editor.formatOnPaste": true,
+          "editor.formatOnType": true
+        },
+        "markdownlint.run": "onSave",
+        "markdownlint.config": {
+          "MD010": false,
+          "MD025": false,
+          "MD033": false,
+          "MD034": false
+        },
+        // YAML
+        "yaml.format.enable": true,
+        "[yaml][dockercompose][github-actions-workflow]": {
+          "editor.defaultFormatter": "redhat.vscode-yaml",
+          "editor.tabSize": 2,
+          "editor.formatOnSave": true,
+          "files.insertFinalNewline": true,
+          "editor.autoIndent": "advanced",
+          "editor.quickSuggestions": {
+            "other": true,
+            "comments": false,
+            "strings": true
+          }
+        },
+        "yaml.schemas": {
+          "https://taskfile.dev/schema.json": [
+            "**/Taskfile.yaml",
+            "**/taskfiles/*.yaml"
+          ]
+        }
+      }
+    },
+    "cSpell.ignorePaths": [
+      ".vscode",
+      ".devcontainer",
+      "Taskfile.yaml",
+      "taskfiles/"
+    ]
+  },
+  "initializeCommand": ".devcontainer/scripts/preCreateCommand.sh",
+  "postCreateCommand": ".devcontainer/scripts/onCreate.sh",
+  "postStartCommand": ".devcontainer/scripts/onStart.sh"
+}

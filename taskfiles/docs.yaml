@@ -1,0 +1,33 @@
+version: '3'
+
+tasks:
+  dev:
+    desc: ドキュメント開発サーバー起動（ホットリロード付き）
+    cmds:
+      - deno task serve
+
+  build:
+    desc: ドキュメントサイトビルド
+    cmds:
+      - deno task build
+
+  clean:
+    desc: ビルド成果物を削除
+    cmds:
+      - deno task clean
+
+  preview:
+    desc: ビルド結果をプレビュー
+    deps: [build]
+    cmds:
+      - cd _site && python3 -m http.server 8081
+
+  upgrade:
+    desc: Lumeを最新バージョンにアップグレード
+    cmds:
+      - deno task lume upgrade
+
+  cache:
+    desc: 依存関係をキャッシュ
+    cmds:
+      - deno cache _config.ts

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    ":semanticCommitTypeAll(chore)",
+    "helpers:pinGitHubActionDigests",
+    "github>aquaproj/aqua-renovate-config#2.8.2"
+  ],
+  "timezone": "Asia/Tokyo",
+  "schedule": ["after 10pm every weekday", "before 5am every weekday"],
+  "labels": ["dependencies", "renovate"],
+  "packageRules": [
+    {
+      "description": "Automerge aqua package updates",
+      "matchManagers": ["aqua"],
+      "matchUpdateTypes": ["patch", "minor"],
+      "automerge": true,
+      "groupName": "aqua packages",
+      "groupSlug": "aqua"
+    },
+    {
+      "description": "Group aqua development tools",
+      "matchManagers": ["aqua"],
+      "matchPackageNames": [
+        "int128/ghcp",
+        "rhysd/actionlint",
+        "suzuki-shunsuke/ghalint",
+        "suzuki-shunsuke/pinact"
+      ],
+      "groupName": "aqua dev tools",
+      "automerge": true
+    },
+    {
+      "description": "Automerge patch updates",
+      "matchUpdateTypes": ["patch"],
+      "automerge": true,
+      "matchPackageNames": ["!aquaproj/aqua-registry"]
+    },
+    {
+      "description": "Automerge minor updates for dev dependencies",
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["minor"],
+      "automerge": true
+    },
+    {
+      "description": "Require approval for major updates",
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
+      "description": "Update aqua-registry with high priority",
+      "matchPackageNames": ["aquaproj/aqua-registry"],
+      "prPriority": 10,
+      "automerge": true
+    },
+    {
+      "description": "Update aqua-installer action",
+      "matchPackageNames": ["aquaproj/aqua-installer"],
+      "matchManagers": ["github-actions"],
+      "automerge": true
+    },
+    {
+      "description": "Group GitHub Actions updates",
+      "matchManagers": ["github-actions"],
+      "groupName": "github actions",
+      "automerge": false,
+      "dependencyDashboardApproval": true
+    }
+  ],
+  "postUpdateOptions": ["gomodTidy", "npmDedupe"],
+  "prConcurrentLimit": 10,
+  "prHourlyLimit": 2,
+  "rebaseWhen": "behind-base-branch",
+  "rangeStrategy": "pin",
+  "commitMessagePrefix": "chore(deps):",
+  "commitMessageAction": "update",
+  "commitMessageTopic": "{{depName}}",
+  "commitMessageExtra": "to {{newVersion}}",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["before 5am on monday"]
+  }
+}

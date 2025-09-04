@@ -1,0 +1,18 @@
+{
+	"servers": {
+		"my-mcp-server-05af8ef7": {
+			"url": "https://mcp.context7.com/mcp",
+			"type": "http"
+		},
+		"vibe_kanban": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"vibe-kanban",
+				"--mcp"
+			],
+			"type": "stdio"
+		}
+	},
+	"inputs": []
+}

@@ -1,0 +1,23 @@
+# Build outputs
+_site/
+dist/
+build/
+
+# Dependencies
+node_modules/
+.aqua/
+
+# Deno
+deno.lock
+
+# Git
+.git/
+
+# Editor
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
